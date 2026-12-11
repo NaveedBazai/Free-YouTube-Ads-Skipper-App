@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ad Skipper</string>
+    <string name="service_description">Taps the Skip Ad button in the YouTube app when it appears. Works only inside YouTube. Does not collect or send any data.</string>
+</resources>
